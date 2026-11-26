@@ -46,8 +46,11 @@ With a unique blend of **technical background (Frontend, Backend, DevOps)** and 
 
 ### 📂 Featured Projects & Case Studies
 
-- **[CookMateAI](https://github.com/RGTPES/Horizon_cookmateAI_ReactNative)** — *Role: Mobile Developer & Product Builder* | AI-powered smart cooking and recipe recommendation mobile app built with React Native.
-- **[HRSystem](https://github.com/RGTPES/hr_system)** — *Role: Business Analyst & Full-Stack Developer* | Human resource management system designed to streamline employee records, attendance, and workflow processes.
+- **[CookMateAI](https://github.com/RGTPES/Horizon_cookmateAI_ReactNative)** — *Role: Team Lead, Business Analyst & Contributor*
+  - Coordinated team workflow, reviewed deliverables, and ensured project milestones stayed on track.
+  - Conducted market research, authored project reports, and contributed to feature development using React Native.
+- **[HRSystem](https://github.com/RGTPES/hr_system)** — *Role: Business Analyst & Full-Stack Developer*
+  - Designed system workflows, database schema, and developed a human resource management system to streamline employee records and attendance processes.
 
 ---
 
